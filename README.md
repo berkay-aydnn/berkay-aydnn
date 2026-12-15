@@ -8,7 +8,7 @@ Building lightweight desktop tools in **Rust**, local-first apps in **Flutter**,
 | --- | --- | --- |
 | [**translate**](https://github.com/berkay-aydnn/translate) | Rust · Flutter · Linux | Lightweight background desktop translator and screen OCR powered by local Mozilla models, with optional DeepL / Google Cloud fallback. |
 | [**takvim**](https://github.com/berkay-aydnn/takvim) | Flutter · Dart · Android | Offline-first calendar and task manager stored as local JSON, with full-calendar zoom, reusable templates, and an Android home-screen widget. |
-| [**Endless-Mafia-Game**](https://github.com/berkay-aydnn/Endless-Mafia-Game) | Unity 6.3 · C# | 1930s Noir 3D endless runner modernized for Unity 6.3 with a curved-world horizon shader, object-pooled chunk streaming, and Art-Deco UI. |
+| [**Endless-Mafia-Game**](https://github.com/berkay-aydnn/Endless-Mafia-Game) | Unity 6.3 · C# | I restored this game, one of the first I ever made. |
 
 #### Open Source
 
